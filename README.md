@@ -3,7 +3,7 @@ title: Sentiment Analyzer
 emoji: 🐠
 colorFrom: pink
 colorTo: blue
-sdk: gradio
+sdk: streamlit
 sdk_version: 6.15.2
 python_version: '3.13'
 app_file: app.py
